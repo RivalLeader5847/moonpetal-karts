@@ -1,5 +1,11 @@
-import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
-import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
+// Moonpetal Karts hand-in for make.fun
+// Copy the offline game and four browser captures into the output directory.
+// The dossier builder sorts captures by filename, so 1-grid.jpg opens the entry.
+// Run MAKEFUN_OUTPUT_DIR=out node main.ts to reproduce the hand-in locally.
+
+import {
+  closeSync, cpSync, existsSync, lstatSync, mkdirSync, openSync, readdirSync, readSync, writeFileSync,
+} from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
